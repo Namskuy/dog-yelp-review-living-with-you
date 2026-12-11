@@ -211,3 +211,20 @@ inside the 199 gate with room to spare.
 - P5 hyper-specific: Tuesday, 6 slices, 2019, chair, birthday cake.
 - P6 dark undertone: a dead pet is being blamed for a theft.
 - P7 n/a (not a pitch).
+
+## Revision note (2026-12-11, fix-up after Verifier check 2)
+
+- What was revised: `main.ts` — `validateLine()` now names the exact gate
+  rule in every failure message (length 1–199, non-whitespace, single line,
+  no control chars with the offending code point), a comment block explains
+  WHY each check mirrors the sealed scorer in RULES.txt, and a new guard
+  rejects a trailing newline inside LINE itself (the writer appends exactly
+  one "\n", so LINE must not carry one).
+- Why: the independent Verifier failed check 2 — main.ts was written once in
+  commit ee8c8ba and never revised, so the transcript gate (entrypoint final
+  content from ≥2 write/edit messages) was not met.
+- Line unchanged: the submitted line is still exactly "Five stars. Dave
+  locks the fridge with a chair. I open it. Last Tuesday I ate his
+  birthday cake, all 6 slices. He blamed the cat. The cat died in 2019.
+  I let him believe it." (173 chars); re-tested twice, exit 0, byte-identical
+  output, sha256 3b033a6a47592ee0347fa9fa92d0e239136750c73a6c16780e71a57b10d76a67.
