@@ -1,5 +1,11 @@
 # Your Dog's One-Line Yelp Review of Living With You
 
+[![Make.fun](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![Rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/Namskuy/dog-yelp-review-living-with-you/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![Reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/Namskuy/dog-yelp-review-living-with-you/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+
+Bounty: https://make.fun/c/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde
+
 A program that writes one line — a Yelp-style review of living with its owner,
 from the dog's point of view — to `/output/entry.txt`.
 
